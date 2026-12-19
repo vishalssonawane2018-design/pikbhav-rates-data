@@ -1,0 +1,56 @@
+{
+  "updatedAt": "2026-12-19T11:52:00+05:30",
+  "source": "starter-template",
+  "state": "Maharashtra",
+  "note": "Replace with automated data.gov.in APMC sync output via sync-mandi-rates.yml",
+  "rates": [
+    {
+      "state": "Maharashtra",
+      "district": "Nashik",
+      "market": "Lasalgaon",
+      "commodity": "Onion",
+      "variety": "Red",
+      "minPrice": 0,
+      "maxPrice": 0,
+      "modalPrice": 0,
+      "arrivalDate": "2026-12-19",
+      "unit": "INR/Quintal"
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "market": "Pune",
+      "commodity": "Tomato",
+      "variety": "Local",
+      "minPrice": 0,
+      "maxPrice": 0,
+      "modalPrice": 0,
+      "arrivalDate": "2026-12-19",
+      "unit": "INR/Quintal"
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Latur",
+      "market": "Latur",
+      "commodity": "Soyabean",
+      "variety": "Yellow",
+      "minPrice": 0,
+      "maxPrice": 0,
+      "modalPrice": 0,
+      "arrivalDate": "2026-12-19",
+      "unit": "INR/Quintal"
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Ahilyanagar",
+      "market": "Kopargaon",
+      "commodity": "Onion",
+      "variety": "Local",
+      "minPrice": 0,
+      "maxPrice": 0,
+      "modalPrice": 0,
+      "arrivalDate": "2026-12-19",
+      "unit": "INR/Quintal"
+    }
+  ]
+}
